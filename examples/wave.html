@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>How waves add</title>
+<style>body{margin:0;background:#122637}canvas{display:block}</style>
+<canvas></canvas>
+<script>
+const c=document.querySelector("canvas"), g=c.getContext("2d")
+c.width=innerWidth
+c.height=innerHeight
+g.scale(innerWidth/1280,innerHeight/720)
+window.draw=(frame,fps)=>{
+  const phase=Math.PI*(1-Math.cos(Math.PI*frame/(fps*3)))/2
+  g.fillStyle="#122637"
+  g.fillRect(0,0,1280,720)
+  g.font="bold 52px sans-serif"
+  g.fillStyle="#fff4d9"
+  g.fillText("What happens when waves meet?",72,92)
+  g.font="24px monospace"
+  g.fillText("PHASE   "+Math.round(phase*180/Math.PI)+"°",932,160)
+  ;["#7deaca","#ff956b","#fff4d9"].forEach((color,i)=>{
+    const y=[225,373,565][i]
+    g.fillStyle=color
+    g.fillText(["A","B","A + B"][i],72,y+6)
+    g.fillStyle="#395362"
+    g.fillRect(210,y,980,2)
+    g.beginPath()
+    for(let x=0;x<=980;x++){
+      const a=Math.sin(x*Math.PI/140), b=Math.sin(x*Math.PI/140+phase)
+      g.lineTo(210+x,y-51*[a,b,a+b][i])
+    }
+    g.strokeStyle=color
+    g.lineWidth=6
+    g.stroke()
+  })
+}
+</script>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="325" viewBox="0 0 1200 325" role="img" aria-label="Video Studio. Edit, caption, mix and finish.">
+<rect width="1200" height="325" rx="18" fill="#0d151d"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#f5efdf">
+<text x="62" y="72" fill="#ff9264" font-weight="bold" font-size="18" letter-spacing="4">SHADOWZ   /   EDITING</text>
+<text x="54" y="166" font-size="88" font-weight="bold" letter-spacing="-4">Video Studio</text>
+<text x="62" y="223" font-size="26">Edit, caption, mix and finish.</text>
+<path stroke="#394956" d="M62 266H1138"/>
+<g fill="#5f7d8d"><rect x="706" y="64" width="154" height="54" rx="6"/><rect x="866" y="64" width="175" height="54" rx="6"/><rect x="1047" y="64" width="91" height="54" rx="6"/></g>
+<g fill="#f5efdf"><rect x="755" y="132" width="130" height="25" rx="5"/><rect x="892" y="132" width="90" height="25" rx="5"/><rect x="989" y="132" width="130" height="25" rx="5"/></g>
+<path stroke="#ff9264" stroke-width="4" stroke-linejoin="round" fill="none" d="M706 208h22l7-9 8 20 8-40 10 52 8-35 7 12h28l5-6 8 14 10-33 10 44 7-28 5 9h22l7-14 10 32 11-49 11 60 10-51 8 29 8-7h50l8-11 7 20 7-22 9 29 8-41 8 48 9-33 9 10h76"/>
+<path d="M955 38h26l-13 16zM966 45h4v207h-4z" fill="#ff7848"/>
+</g></svg>

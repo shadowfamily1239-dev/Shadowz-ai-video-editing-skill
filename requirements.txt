@@ -1,0 +1,2 @@
+# Subtitle layout and animated titles
+Pillow>=10.4,<14

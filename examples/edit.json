@@ -1,0 +1,14 @@
+{
+  "size": [1280,720],
+  "fps": 30,
+  "shots": [
+    {"src":"demo/plate0.mp4","in":0.2,"frames":72},
+    {"src":"Orbit.mp4","frames":108,"overlap":12,"join":"fade","saturation":1.12},
+    {"src":"demo/plate2.mp4","frames":90,"overlap":6,"join":"dissolve"}
+  ],
+  "layers": [
+    {"src":"demo/type0.png","at":0,"frames":60,"fade":5},
+    {"src":"demo/type2.png","at":172,"frames":80,"fade":6}
+  ],
+  "audio": [{"src":"demo/pulse.wav","at":0,"frames":252,"gain":0.9,"fade":12}]
+}
